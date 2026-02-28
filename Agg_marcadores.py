@@ -59,7 +59,7 @@ for nombredoc in archivos_csv:
     inicios_finales[:, 0] = documento_filtrado.drop_duplicates(subset="SourceStimuliName", keep="first")["Timestamp"].values
     inicios_finales[:, 1] = documento_filtrado.drop_duplicates(subset="SourceStimuliName", keep="last")["Timestamp"].values
 
-    #Dejo todo con respcto al inicio de la línea base
+    #Dejo alineado con respecto al inicio de la línea base
     inicios_finales -= inicios_finales[0, 0]
 
     #Busco el archivo mat correspondiente al csv
