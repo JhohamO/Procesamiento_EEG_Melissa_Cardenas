@@ -1,0 +1,15 @@
+# Carpetas innecesarias
+Affectiva_control/*
+Affectiva_experimental/*
+Archivos_BrainVision_control/*
+Archivos_BrainVision_experimental/*
+Labchart_control/*
+Labchart_experimental/*
+Resultados/*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
