@@ -8,7 +8,7 @@ import scipy.io
 archivos_csv = glob.glob("Affectiva_experimental\\*.csv")
 archivos_mat = glob.glob("Labchart_experimental\\*.mat")
 
-"""Sujetos a quitar en control"""
+# """Sujetos a quitar en control"""
 # #Solo hay registro de un canal y está vacío
 # archivos_csv.remove('Affectiva_control\\001_cm14.csv')  #Es un archivo vacío
 # archivos_csv.remove('Affectiva_control\\014_cm250.csv')  #Sujeto a quitar
@@ -63,8 +63,8 @@ for nombredoc in archivos_csv:
     inicios_finales -= inicios_finales[0, 0]
 
     #Busco el archivo mat correspondiente al csv
-    nombre_buscar = nombredoc[-7:-4]
-    buscado = next((mats for mats in archivos_mat if mats[-7:-4] == nombre_buscar), None)
+    nombre_buscar = nombredoc[-8:-4]
+    buscado = next((mats for mats in archivos_mat if mats[-8:-4] == nombre_buscar), None)
 
     """Aquí agrego una condición cuando buscando sea None"""
     if buscado is None:
@@ -148,8 +148,8 @@ for nombredoc in archivos_csv:
     canales_eeg = [nombre_canales[i] for i in indices_reordenados]
 
     #Guardo el archivo eeg
-    pybv.write_brainvision(data=datosEEG, sfreq=1000, ch_names=canales_eeg, fname_base=nombredoc[-7:-4],
-                               folder_out="./Archivos_BrainVision_experimental", events=eventos, overwrite=True)
+    pybv.write_brainvision(data=datosEEG, sfreq=1000, ch_names=canales_eeg, fname_base=nombredoc[-8:-4],
+                               folder_out="./Archivos_BrainVision", events=eventos, overwrite=True)
 
 
 

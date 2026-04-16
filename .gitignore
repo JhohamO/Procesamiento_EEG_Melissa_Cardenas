@@ -1,11 +1,20 @@
 # Carpetas innecesarias
 Affectiva_control/*
 Affectiva_experimental/*
-Archivos_BrainVision_control/*
-Archivos_BrainVision_experimental/*
+Archivos_BrainVision/*
 Labchart_control/*
 Labchart_experimental/*
+Limpios/*
 Resultados/*
+
+# Mantener placeholders
+!Affectiva_control/.gitkeep
+!Affectiva_experimental/.gitkeep
+!ArchivosBrainVision/.gitkeep
+!Labchart_control/.gitkeep
+!Labchart_experimental/.gitkeep
+!Limpios/.gitkeep
+!Resultados/.gitkeep
 
 # Python
 __pycache__/
